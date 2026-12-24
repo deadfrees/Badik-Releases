@@ -1,45 +1,50 @@
-<div align="center">
-  <img src="./assets/owl.png" width="108" alt="Сова Badik">
-  <h1>Badik Audio Control</h1>
-  <p>Системный эквалайзер для Windows<br>Настрой звук музыки, игр и браузера в одном окне.</p>
-  <p><a href="https://github.com/deadfrees/Badik-Releases/releases/latest/download/Badik-Audio-Control-Setup.exe"><img src="./assets/download.svg" width="342" alt="Скачать Badik Audio Control для Windows x64"></a></p>
-  <p><b>1.0.0 Stable</b> · Windows 10 и 11 · 3,34 МБ · RU / EN</p>
-  <p><a href="https://github.com/deadfrees/Badik-Releases/releases/latest">Страница релиза</a>　·　<a href="https://github.com/deadfrees/Badik-Releases/releases/latest/download/Badik-Audio-Control-Setup.exe.sha256">SHA-256</a></p>
-</div>
+![Badik Audio Control — сова над ночной долиной](./assets/header.png)
 
----
+# Badik Audio Control
 
-### Первый запуск
+**Windows 10 / 11 x64**　·　[Первый запуск](#первый-запуск)　·　[Возможности](#возможности)　·　[Все версии](https://github.com/deadfrees/Badik-Releases/releases)
 
-1. [Скачай установщик](https://github.com/deadfrees/Badik-Releases/releases/latest/download/Badik-Audio-Control-Setup.exe) и установи Badik Audio Control. Для интерфейса нужен Microsoft Edge WebView2 Runtime.
-2. Открой **Устройства → Мастер настройки**. Проверь, что мастер нашёл нужные наушники или динамики.
-3. Для обработки звука нужен [Equalizer APO](https://sourceforge.net/projects/equalizerapo/). Он устанавливается отдельно. Если мастер не обнаружил привязку, выбери нужный выход в **Device Selector → Playback devices** и следуй подсказкам установщика.
-4. Вернись в мастер и повтори проверку. Выбери профиль, например **No Bass**, если хочется уменьшить бас, и примени его.
+## Свой звук для наушников и колонок
 
-> Установщик 1.0.0 без цифровой подписи. Windows может показать предупреждение. Для проверки файла сравни результат команды ниже с SHA-256 на странице релиза.
+Настраивай музыку, игры и голосовой чат в одном окне. **Badik Audio Control** запоминает профиль каждого выхода и переключает настройки, когда ты меняешь устройство.
+
+[![Скачать для Windows x64](./assets/download.svg)](https://github.com/deadfrees/Badik-Releases/releases/latest/download/Badik-Audio-Control-Setup.exe)
+
+[1.1.0 Stable · EXE](https://github.com/deadfrees/Badik-Releases/releases/download/v1.1.0/Badik-Audio-Control-Setup.exe)　·　14,82 МБ　·　Русский / English　·　[SHA-256](https://github.com/deadfrees/Badik-Releases/releases/download/v1.1.0/Badik-Audio-Control-Setup.exe.sha256)
+
+**Новое в 1.1.0** · Equalizer APO 1.4.2 уже в установщике. На чистом ПК можно подключить основной выход автоматически. При обновлении существующие настройки APO сохраняются. [Руководство](https://github.com/deadfrees/Badik-Releases/releases/download/v1.1.0/USER_GUIDE.html)
+
+## Первый запуск
+
+1. При обновлении выбери «Выход» в меню BAC в трее. Запусти установщик. Для интерфейса нужен Microsoft Edge WebView2 Runtime.
+2. Если мастер предлагает установить Equalizer APO, сверь название выхода и подтверди запрос Windows. Не переключай окна во время настройки. Возможен краткий перерыв звука.
+3. Открой **Устройства → Мастер настройки** в BAC. Если привязка не подтверждена, открой **Device Selector → Playback devices** в Equalizer APO. Отметь нужные наушники или динамики и следуй подсказкам. Вернись в BAC и нажми **Проверить снова**.
+4. Выбери один из 16 пресетов. Попробуй **No Bass**, чтобы приглушить бас. Нажми **Прослушать**, а затем **Завершить**, чтобы вернуть исходное звучание.
+
+> Установщик 1.1.0 без цифровой подписи. Если Windows покажет предупреждение, проверь контрольную сумму файла.
 
 <details>
-<summary>Как проверить загрузку в PowerShell</summary>
+<summary>Как проверить установщик в PowerShell</summary>
 
-Открой PowerShell в папке с установщиком и выполни команду
+Открой PowerShell в папке загрузки и выполни команду
 
 ~~~powershell
 Get-FileHash .\Badik-Audio-Control-Setup.exe -Algorithm SHA256
 ~~~
 
-Если значения отличаются, не запускай файл.
+Сравни результат с файлом SHA-256 для этой версии. При несовпадении не запускай установщик.
 
 </details>
 
-### Настрой звук под себя
+## Возможности
 
-| Раздел | Возможности |
+| Раздел | Что можно сделать |
 | :--- | :--- |
-| **Эквалайзер** | 10, 15 или 31 полоса, параметрические фильтры и защита от клиппинга |
-| **Профили** | 16 готовых вариантов, сохранение своих настроек и автопереключение при смене выхода |
-| **Приложения** | Громкость и отключение звука для отдельных приложений |
-| **Спектр** | Визуализация частот на выбранном выходе по запросу |
+| **Эквалайзер** | Выбрать 10, 15 или 31 полосу, настроить параметрические фильтры и защиту от клиппинга |
+| **Профили** | Сохранить настройки для каждого выхода и включить автоматическое переключение |
+| **Приложения** | Изменить громкость игры, браузера или чата по отдельности |
+| **Спектр** | Посмотреть, какие частоты преобладают в звуке |
 
 При входе в Windows приложение по умолчанию запускается в трее. Автозапуск можно отключить в настройках.
 
-Обработка рассчитана на совместимые стереовыходы с Equalizer APO. Устройства BEHRINGER и UM2 в этой версии исключены из управления.
+Поддерживаются совместимые стереовыходы с Equalizer APO. Устройства BEHRINGER и UM2 исключены из управления.
